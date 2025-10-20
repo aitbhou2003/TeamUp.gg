@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body>
+<body class="body-annonce">
     <!-- Header -->
     <header>
         <div class="logo">
@@ -17,7 +17,7 @@
         <nav>
             <ul>
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="">Comment ça marche</a></li>
+                <li><a href="file:///C:/Users/ABDERRAHIM/Desktop/breefs/TeamUp/index.html#cm">Comment ça marche</a></li>
                 <li><a href="joures.html">Joueurs</a></li>
                 <li><a href="annonce.html">Communauté</a></li>
                 <li><a class="login" href="">Connexion</a></li>
@@ -25,15 +25,17 @@
             </ul>
         </nav>
     </header>
+    <h1 class="an-h1">Soimettez votre annonce</h1>  
+    <div class="ligne-b"></div>
 
-    <section class="annonce">
-        <h1>Soimettez votre annonce</h1>  
-            <form class="annonce-form">
-                <div>
+    <div class="container">
+            <div class="annonce">
+            <div class="annonce-form">
+                <div class="form1">
                     <label for="">username</label><br>
-                    <input type="text" class="annonce-input" placeholder="saisir votre username" id=""><br>
-                </div><br>
-                <div>
+                    <input type="text" class="annonce-input" placeholder="saisir votre username" id="">
+                </div>
+                <div class="form1">
                     <label for="">game</label><br>
                     <select class="annonce-select">
                         <option hidden disabled selected value="">select</option>
@@ -45,8 +47,8 @@
                         <option>Battlefield 2042</option>
                         <option>Grand Theft Auto V</option>
                 </select>
-                </div><br>
-                <div>
+                </div>
+                <div class="form1">
                     <label for="">niveaux</label><br>
                         <select  class="annonce-select" name="nn" id="">
                         <option hidden disabled selected value="">select</option>
@@ -56,8 +58,8 @@
                         <option>niveaux 4</option>
                         <option>niveaux 5</option>
                 </select>
-                </div><br>
-                <div>
+                </div>
+                <div class="form1">
                     <label for="">Role</label><br>
                     <select  class="annonce-select" name="nn" id="">
                         <option hidden disabled selected value="">select</option>
@@ -67,18 +69,21 @@
                         <option>niveaux 4</option>
                         <option>niveaux 5</option>
                 </select>
-                </div><br>
-                <div>
+                </div>
+                <div class="form1">
                     <label for="">description</label><br>
                     <input class="annonce-input" type="text" placeholder="votre description" id=""><br>
-                </div><br>
+                </div>
                 <div>
                     <button class="annonce-button">save</button>
                 </div>
                 
-            </form>
+            </div>
         
-    </section>
+    </div>
+    </div>
+
+
 
     
 
