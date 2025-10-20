@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif
+    font-family: Arial, Helvetica, sans-serif ;
 }
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
@@ -135,7 +135,7 @@ header nav ul li a{
     border-radius: 5px;
     background: var(--backround-gredead1);
     font-size: 15px;
-    font-family: Arial, Helvetica, sans-serif
+    font-family: Arial, Helvetica, sans-serif ;
 
 }
 
@@ -251,6 +251,11 @@ header nav ul li a{
     text-align: center;
     color: #ffffff;
 }
+
+.palyers{
+    text-align: center;
+    color: #ffffff;
+}
 .how{
     background-color: #0a0e27;
 }
@@ -315,88 +320,16 @@ footer .footer-card{
     border-radius: 7px;
 }
 
-.annonce{
-    display: flex;
-    width: 100%;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding-bottom: 86px;
-    background-image: url("9.jpg");    
-    
-}
-
-.annonce-form{
-    display: flex;
-    border: 1px #00bbff solid;
-    padding: 20px 10px;
-    border-radius: 20px;
-    background: #0A0E27;
-    justify-content: flex-start;
-    gap: 5px;
-    margin-bottom: 40px;
-}
-.annonce h1{
-    color: #ffffff;
-    margin-bottom: 20px;
-    margin-top: 110px;
-
-}
-
-
-.annonce .annonce-form div label{
-    color: #00FFFF;
-    font-family: Arial, Helvetica, sans-serif ;
-    margin-bottom: 7px;
-    text-align: center;
-}
-
-.annonce-input{
-    padding: 10px;
-    border: solid 0.2px #0e4559;
-    background-color: #0A0E27;
-    border-radius: 10px;
-    padding-left: 50px;
-    padding-right: 50px;
-    margin-top: 10px;
-    color: white;
-}
-
-.annonce-select{
-    padding: 10px;
-    border: solid 0.2px #0e4559;
-    background-color: #0A0E27;
-    border-radius: 10px;
-    padding-left: 50px;
-    padding-right: 50px;
-    margin-top: 10px;
-    color: white;
-    margin-bottom: 7px;
-
-}
-
-.annonce-button{
-    margin-top: 27px;
-    border: 2px;
-    padding: 10px;
-    padding-left: 14px;
-    padding-right: 14px;
-    border-radius: 5px;
-    background: var(--backround-gredead1);
-    font-size: 15px;
-    font-family: Arial, Helvetica, sans-serif
-
-
-}
 .joueurs{
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
     gap: 15px;
     padding-bottom: 85px;
     flex-wrap: wrap;
-    margin-top: 18px;
+    margin-top: 37px;
 }
+
 .joueurs .image-i{
     border-radius: 100%;
     border: #00FFFF solid 4px;
@@ -488,7 +421,7 @@ footer .footer-card{
     align-items: center;
     justify-content: center;
     padding-bottom: 86px;
-    background-image: url("8.jpg");
+    background : var(--backround-gredead2)
 }
 
 .filter div label{
@@ -590,4 +523,189 @@ footer .footer-card{
     background: var(--backround-gredead4);
     top: 18px;
     left: 570px;
+}
+
+.ligne-a{
+    position: relative;
+    padding-left: 7px;
+    width: 122px;
+    padding-right: 7px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+    border-radius: 29px;
+    background: var(--backround-gredead4);
+    top: 3px;
+    left: -9px;
+}
+
+.annonce{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    justify-content: center;
+    padding: 21px 5opx;
+    border: 2px #08599b solid;
+    border-radius: 10px;
+    margin-top: 33px;
+    margin-bottom: 33px;
+    
+}
+.an-h1{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif ;
+    text-align: center;
+    margin-bottom: 17px;
+    margin-top: 22px;
+}
+
+.ligne-b{
+    position: relative;
+    padding-left: 7px;
+    width: 122px;
+    padding-right: 7px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+    border-radius: 29px;
+    background: var(--backround-gredead4);
+    top: 3px;
+    left: 561px;
+}
+
+.annonce-form{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap : 10px;
+    padding: 15px 0;
+}
+
+.annonce .annonce-form .form1{
+    display: flex;
+    flex-direction: column;
+}
+
+.annonce-input{
+    width: 80%;
+    margin: auto;
+    padding: 10px;
+    border: solid 2px #00bbff;
+    border-radius: 5px;
+}
+
+.annonce-select{
+    width: 80%;
+    margin: auto;
+    padding: 10px;
+    border: solid 2px #00bbff;
+    border-radius: 5px;
+}
+
+.form1 label{
+    color: #00bbff;
+    font-family: Arial, Helvetica, sans-serif ;
+    font-size: x-large;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.annonce-button{
+    margin-top: 10px;
+    border: 2px;
+    padding: 10px;
+    padding-left: 14px;
+    padding-right: 14px;
+    border-radius: 5px;
+    background: var(--backround-gredead1);
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif ;
+}
+
+.body-annonce{
+    background: var(--backround-gredead2);
+}
+
+.com{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif ;
+    text-align: center;
+    margin-bottom: 17px;
+    margin-top: 22px;
+
+}
+
+
+.num{
+    margin-left: auto;
+    margin-right: auto;
+    height: auto;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 32px;
+    background: var(--backround-gredead4);
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.des{
+    color: #B0B0B0;
+    margin-top: 13px;
+}
+
+.cardss{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 33px;
+    margin-top: 48px;
+    padding-bottom: 85px;
+
+
+}
+
+.cardi{
+    border: #0e4559 solid 2px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-block: 30px;
+    padding-inline: 56px;
+    border-radius: 21px;
+
+}
+
+.cards-about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 33px;
+    margin-top: 48px;
+    padding-bottom: 85px;
+    margin-inline: 26px;
+}
+.cardb{
+    border: #0e4559 solid 2px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-block: 30px;
+    padding-inline: 36px;
+    border-radius: 21px;
+    gap: 21px;
+}
+
+.about-des{
+    color: white;
+}
+
+.about-name{
+    color: #00bbff;
+}
+
+.about-game{
+    color: #666666;
 }
